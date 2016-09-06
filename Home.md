@@ -12,7 +12,7 @@ Gra będzie symulować mini kasyno, w którym dokonujemy “zakupu” punktów, 
 Sama gra polega na wielokrotnemu losowaniu trzech symboli, oczekując takiego samego wyniku. Symbole są wybierane losowo przez program.
 Gra kończy się jeśli użytkownik wylosował trzy takie same symbole lub skończyły mu się środki na koncie.
 
-Ad.2.
+Ad.3.
 
 Przede wszystkim mamy podział na trzy grupy pakietów: client, server oraz shared.
 Pierwsza z nich zawiera podpakiety frames oraz networkClient. Pierwszy z nich zawiera szereg klas odpowiedzialnych za wyświetlanie poszczególnych okienek z podziałem na klasy odpowiedzialne za widok oraz logikę:
