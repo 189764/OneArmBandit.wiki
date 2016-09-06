@@ -12,6 +12,15 @@ Gra będzie symulować mini kasyno, w którym dokonujemy “zakupu” punktów, 
 Sama gra polega na wielokrotnemu losowaniu trzech symboli, oczekując takiego samego wyniku. Symbole są wybierane losowo przez program.
 Gra kończy się jeśli użytkownik wylosował trzy takie same symbole lub skończyły mu się środki na koncie.
 
+Ad.2.
+
+W naszym programie wykorzystaliśmy architekturę typy klient-serwer. Charakteryzuje się ona tym, że współdziałają ze sobą dwie kategorie systemu: klient oraz serwer. Komunikacja miedzy procesami w naszym programie odbywa się przy pomocy socketów. Wykorzystaliśmy wersje Java1.0.?? Komunikacja między serwerem a klientem rozpoczyna się po stronie serwera. Po swojej stronie serwer tworzy gniazdo o okreśłonych parametrach takich jak: port oraz kanał komunikacyjny a następnie czeka na połączenie ze strony klienta. Za ustanowienie połączenia odpowiedzialny jest klient. Aby ustanowić połączenie klient powinien znać host serwera oraz numer portu a następnie utworzyć własne gniazdo z poznanymi ze strony serwera zmiennymi. Kolejnym krokiem jest zatwierdzenie przez serwer połączenia ze strony klienta. Za komunikację między klientem a serwerem odpowiedzialne są strumienie wejściowe i strumienie wyjściowe, które znajdują się w gnieździe zainicjowanym po stronie klienta. Za połączenie pomiędzy klientem a serwerem odpowiedzialne są dwie klasy: ClientConnector.java oraz ClientSendReceive
+
+ClientConnector.java -> server socket 
+ClientSendReceive    -> client socket
+
+W klasie ClientConnector tworzymy gniazdo serwera a później definiujemy parametry takie jak: adres hosta oraz adres portu.W dalszym kroku oczekujemy na połączenie ze strony klienta na tym gnieździe. Następnie po akceptacji połączenia od klienta tworzone jest gniazdo komunikacyjne zawierające informacje o połączonym kliencie oraz obsłudze jego zadań. Ostatnim krokiem jest komunikacja przy pomocy strumieni powiązanych z odpowiednim gniazdem.
+
 Ad.3.
 
 Przede wszystkim mamy podział na trzy grupy pakietów: client, server oraz shared.
