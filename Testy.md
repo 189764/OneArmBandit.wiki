@@ -1,0 +1,1 @@
+Do testowania naszego programu zostały napisane testy jednostkowe z użyciem Mockito. Również nasze repozytorium na GitHubie zostało zintegrowane z Travisem.
